@@ -4,4 +4,4 @@
 
 **Content**
 
-* [How To](https://github.com/balda09/Test/wiki)
+* [How To](https://github.com/balda09/Test/wiki/Second-Page)
